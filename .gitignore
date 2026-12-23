@@ -1,0 +1,6 @@
+node_modules*/
+*- Copy.*
+*- Copy/
+.env
+.env.*
+!.env.example
